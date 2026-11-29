@@ -1,13 +1,13 @@
 {
-  "version": "4.2.6",
-  "build": 5,
+  "version": "4.2.7",
+  "build": 6,
   "download_url": "https://tqm-mos.com/tv/TQM•📺-4.2.6.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Hỗ trợ phát .mpd",
-    "Hiển thị lịch phát sóng các kênh.",
-    "Hiển thị tín hiệu kênh.",
-    "Thêm bộ giải mã video , dung lượng App đã thay đổi ( 19MB )."
+    "Danh mục Bóng đá được sắp xếp lại.",
+    "Mở rộng thêm phạm vi thông báo các giải đấu trong Tab Bóng đá.",
+    "Trên các máy PROMAX trở nên lịch thi đấu được mở rộng hiển thị nhiều hơn.",
+    "Lịch phát sóng với TIVI được thay API mới."
   ]
 }
