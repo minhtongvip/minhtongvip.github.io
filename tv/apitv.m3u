@@ -34,38 +34,6 @@ https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist10
 
 
 
-
-#EXTINF:-1 tvg-id="vtv1" tvg-logo="https://i.postimg.cc/F1nZ7403/VTV1.png" group-title="VTV",VTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=2
-#EXTINF:-1 tvg-id="vtv2" tvg-logo="https://i.postimg.cc/t15dyQX4/VTV2.png" group-title="VTV",VTV2
-https://vmttv.dpdns.org/tv360/?id=vtv2
-#EXTINF:-1 tvg-id="vtv3" tvg-logo="https://i.postimg.cc/7bc3qNyC/VTV3.png" group-title="VTV",VTV3
-https://vmttv.dpdns.org/tv360/?id=vtv3
-#EXTINF:-1 tvg-id="vtv4" tvg-logo="https://i.postimg.cc/8jGLm7cp/VTV4.png" group-title="VTV",VTV4
-https://vmttv.dpdns.org/tv360/?id=vtv4
-#EXTINF:-1 tvg-id="vtv5" tvg-logo="https://i.postimg.cc/xJ8m2Xxt/VTV5.png" group-title="VTV",VTV5
-https://freem3u.xyz/api/live/play.m3u8?vid=110
-#EXTINF:-1 tvg-id="vtv5tnb" tvg-logo="https://i.postimg.cc/CnffRWV7/VTV5-TNB.png" group-title="VTV",VTV5 Tây Nam Bộ
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
-#EXTINF:-1 tvg-id="vtv5tn" tvg-logo="https://i.postimg.cc/PPYwTsyr/VTV5-TN.png" group-title="VTV",VTV5 Tây Nguyên
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
-#EXTINF:-1 tvg-id="vtv6" tvg-logo="https://i.postimg.cc/tYQsrvj2/VTV6.png" group-title="VTV",VTV6
-https://vmttv.dpdns.org/tv360/?id=vtv6
-#EXTINF:-1 tvg-id="vtv7" tvg-logo="https://i.postimg.cc/xXgq10zj/VTV7.png" group-title="VTV",VTV7
-https://vmttv.dpdns.org/tv360/?id=vtv7
-#EXTINF:-1 tvg-id="vtv8" tvg-logo="https://i.postimg.cc/y3F84BKC/VTV8.png" group-title="VTV",VTV8
-https://vmttv.dpdns.org/tv360/?id=vtv8
-#EXTINF:-1 tvg-id="vtv9" tvg-logo="https://i.postimg.cc/SnQN5wtB/VTV9.png" group-title="VTV",VTV9
-https://vmttv.dpdns.org/tv360/?id=vtv9
-#EXTINF:-1 tvg-id="vtv10" tvg-logo="https://i.postimg.cc/tnH9zfxF/VTV10.png" group-title="VTV",VTV10
-https://vmttv.dpdns.org/tv360/?id=vtv10
-
-#EXTINF:-1 tvg-id="vietnamtoday" tvg-logo="https://i.imgur.com/p9bWxfm.png" group-title="KÊNH THIẾT YẾU",VIETNAM TODAY
-https://freem3u.xyz/api/live/play.m3u8?vid=9951
-
-
-
-
 #EXTINF:-1 tvg-id="tv360c1" group-title="TV360" tvg-logo="https://tqm-mos.com/img/logo/TV360C1.png", TV360 C1 Châu Âu
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-c1-chau-au
