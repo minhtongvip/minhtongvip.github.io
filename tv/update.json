@@ -1,12 +1,12 @@
 {
-  "version": "4.2.8",
-  "build": 7,
-  "download_url": "https://tqm-mos.com/tv/TQM•📺-4.2.8.ipa",
+  "version": "4.2.9",
+  "build": 8,
+  "download_url": "https://tqm-mos.com/tv/TQM•📺-4.2.9.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Cải tiến trình phát.(Beta1)",
-    "Thêm nút hiển thị lịch thi đấu Bóng đá.",
-    "Sửa lỗi thông báo trận đấu ấn vào ra 2 trình phát (Beta1)"
+    "Trình phát được viết lại.",
+    "Thêm nút 🗓 Lịch , vào Tab Bóng đá.",
+    "Sửa lỗi khi ấn vào thông báo mở trận đấu mở 2 trình phát."
   ]
 }
