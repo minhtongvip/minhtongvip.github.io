@@ -1,10 +1,11 @@
 {
-  "versionName": "2.2.",
-  "versionCode": 4,
-    "apkUrl": "https://tqm-mos.com/tv/TQM•📺-2.2.apk",
+  "versionName": "2.2.1",
+  "versionCode": 5,
+    "apkUrl": "https://tqm-mos.com/tv/TQM•📺-2.2.1.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
-    "Trình phát được viết lại.",
-    "Tab Bóng đá thêm nút xem lịch thi đấu các trận."
+    "Viết lại trình cập nhật Ứng dụng, không cần phụ thuộc trình duyệt bên ngoài.",
+    "Sửa lỗi thêm nguồn ( M3U ).",
+    "Thông báo nhắc trận đấu bắt đầu."
   ]
 }
