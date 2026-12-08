@@ -1,12 +1,10 @@
 {
-  "version": "4.2.9",
-  "build": 8,
+  "version": "4.3",
+  "build": 9,
   "download_url": "https://tqm-mos.com/tv/TQM•📺-4.2.9.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Trình phát được viết lại.",
-    "Thêm nút 🗓 Lịch , vào Tab Bóng đá.",
-    "Sửa lỗi khi ấn vào thông báo mở trận đấu mở 2 trình phát."
+    "Phim ảnh có thể thêm Addon."
   ]
 }
