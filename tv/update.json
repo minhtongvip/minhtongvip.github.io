@@ -5,6 +5,7 @@
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Phim ảnh có thể thêm Addon."
+    "Phim ảnh có thể thêm Addon.",
+    "Danh sách Phim đang xem thay đổi theo từng API"
   ]
 }
