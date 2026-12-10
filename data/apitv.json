@@ -1,20 +1,44 @@
 {
   "codes": [
     {
+      "udid": "0a8cudid8364935udidc3817e2309b08cd",
+      "okone": 1
+    },
+    {
+      "udid": "0a8ca7d836udidd6894c3817e230udid",
+      "okone": 1
+    },
+    {
+      "udid": "0a8udidd83649356894c3817e2309b08cd",
+      "okone": 1
+    },
+    {
+      "udid": "0a8udid83649356894c3817e2309b08cd",
+      "okone": 1
+    },
+    {
+      "udid": "0a8ca7d836493568uidd3817e2309b08cd",
+      "okone": 1
+    },
+    {
+      "udid": "0a8ca7d83649356894c3817e2309b08cd",
+      "okone": 1
+    },
+    {
       "udid": "00008190-00722292C3E2A001C",
-      "okone": 2
+      "okone": 1
     },
     {
       "udid": "00008170-0002297103E2A001C",
-      "okone": 2
+      "okone": 1
     },
     {
       "udid": "00008150-0005502C3E2A001C",
-      "okone": 2
+      "okone": 1
     },
     {
       "udid": "00008140-0003392C3E2A001C",
-      "okone": 1
+      "okone": 2
     },
     {
       "udid": "lao379473817e2309b0doejcoexa802669462",
@@ -242,7 +266,7 @@
     },
     {
       "udid": "00008120-00015522266B601E",
-      "okone": 1
+      "okone": 2
     },
     {
       "udid": "00008101-0010495A1184001E",
