@@ -1,11 +1,10 @@
 {
-  "version": "4.3.1",
-  "build": 10,
-  "download_url": "https://tqm-mos.com/tv/TQM•📺-4.3.1.ipa",
+  "version": "4.3.2",
+  "build": 11,
+  "download_url": "https://tqm-mos.com/tv/TQM•📺-4.3.2.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Đồng bộ nền trình phát với STTBar.",
-    "Viết lại Danh mục Tab Bóng Đá"
+    "Sửa lỗi Bóng Đá bị mất trận."
   ]
 }
