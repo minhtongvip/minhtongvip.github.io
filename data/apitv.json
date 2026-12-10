@@ -1,6 +1,22 @@
 {
   "codes": [
     {
+      "udid": "00008190-00722292C3E2A001C",
+      "okone": 2
+    },
+    {
+      "udid": "00008170-0002297103E2A001C",
+      "okone": 2
+    },
+    {
+      "udid": "00008150-0005502C3E2A001C",
+      "okone": 2
+    },
+    {
+      "udid": "00008140-0003392C3E2A001C",
+      "okone": 1
+    },
+    {
       "udid": "lao379473817e2309b0doejcoexa802669462",
       "okone": 2
     },
@@ -123,6 +139,18 @@
     {
       "udid": "pdc58j10ucs-TV",
       "okone": 2
+    },
+    {
+      "udid": "i83ju801cs-TV",
+      "okone": 1
+    },
+    {
+      "udid": "iop5j72010i-TV",
+      "okone": 1
+    },
+    {
+      "udid": "io749j310ucs-TV",
+      "okone": 1
     },
     {
       "udid": "ioc5j310ucs-TV",
