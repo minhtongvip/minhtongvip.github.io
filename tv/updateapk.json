@@ -1,9 +1,11 @@
 {
-  "versionName": "2.2.2",
+  "versionName": "2.2.3",
   "versionCode": 6,
-    "apkUrl": "https://tqm-mos.com/tv/TQM•📺-2.2.1.apk",
+    "apkUrl": "https://tqm-mos.com/tv/TQM•📺-2.2.2.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
-    "Phim ảnh có thể thêm Addon."
+    "Viết lại danh mục Tab Bóng Đá.",
+    "Nhãn Tab Phim ảnh khi thêm Addon được viết lại",
+    "Sửa lỗi không cài đặt được khi cập nhật"
   ]
 }

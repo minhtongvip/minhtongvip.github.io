@@ -1,13 +1,11 @@
 {
-  "version": "4.3",
+  "version": "4.3.1",
   "build": 9,
   "download_url": "https://tqm-mos.com/tv/TQM•📺-4.3.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Phim ảnh có thể thêm Addon.",
-    "Danh sách Phim đang xem thay đổi theo từng API",
-    "Đồng bộ lịch phát sóng Tivi và trình phát",
-    "Viết lại trình phát 1 số thay đổi"
+    "Đồng bộ nền trình phát với STTBar.",
+    "Viết lại Danh mục Tab Bóng Đá"
   ]
 }
