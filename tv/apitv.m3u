@@ -4,7 +4,7 @@ https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
 #EXTINF:-1 tvg-id="vtv3" tvg-logo="https://tqm-mos.com/img/tv/vtv3.png" group-title="VTV",VTV3
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8
-#EXTINF:-1 tvg-id="vtv4" tvg-logo="https://tqm-mos.com/img/tv/vtv5.png" group-title="VTV",VTV4
+#EXTINF:-1 tvg-id="vtv4" tvg-logo="https://tqm-mos.com/img/tv/vtv4.png" group-title="VTV",VTV4
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv4/free/master.m3u8
 #EXTINF:-1 tvg-id="vtv5" tvg-logo="https://tqm-mos.com/img/tv/vtv5.png" group-title="VTV",VTV5
 https://freem3u.xyz/api/live/play.m3u8?vid=110
@@ -24,7 +24,7 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9/free/master.m3u8
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10/free/master.m3u8
 
 #EXTINF:-1 tvg-id="vietnamtoday" tvg-logo="https://i.imgur.com/p9bWxfm.png" group-title="KÊNH THIẾT YẾU",VIETNAM TODAY
-https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=9951
 
 
 
