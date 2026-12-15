@@ -1,9 +1,10 @@
 {
-  "versionName": "2.2.4",
-  "versionCode": 8,
-    "apkUrl": "https://tqm-mos.com/tv/TQM•📺-2.2.4.apk",
+  "versionName": "2.2.5",
+  "versionCode": 9,
+    "apkUrl": "https://tqm-mos.com/tv/TQM•📺-2.2.5.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
-    "Sửa lỗi Bóng Đá bị mất trận."
+    "Viết lại giao diện Tab Phim cho Điện Thoại.",
+    "Hỗ trợ CleanTV đưa kênh nên màn hình và trình phát ( Beta )"
   ]
 }
