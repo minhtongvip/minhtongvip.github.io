@@ -1,11 +1,12 @@
 {
-  "version": "4.3.3",
-  "build": 12,
+  "version": "4.3.4",
+  "build": 13,
   "download_url": "https://tqm-mos.com/tv/TQMTV.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Sửa lỗi trình phát cho Carplay.",
-    "Trình phát đã được Fix cho IOS 9 trở nên không còn bị giật khung hình."
+    "Sửa lỗi trình phát cho Cảplay ( Beta ).",
+    "Trình phát được viết lại",
+    "Giao diện Bóng đá được viết lại"
   ]
 }
