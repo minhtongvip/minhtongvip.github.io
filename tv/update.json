@@ -1,11 +1,11 @@
 {
   "version": "4.3.4",
   "build": 13,
-  "download_url": "https://tqm-mos.com/tv/TQMTV.ipa",
+  "download_url": "https://tqm-mos.com/tv/TQMTV434.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Sửa lỗi trình phát cho Cảplay ( Beta ).",
+    "Sửa lỗi trình phát cho Carplay ( Beta ).",
     "Trình phát được viết lại",
     "Giao diện Bóng đá được viết lại"
   ]
