@@ -1,10 +1,9 @@
 {
-  "versionName": "2.2.5",
-  "versionCode": 9,
-    "apkUrl": "https://tqm-mos.com/tv/TQMTV.apk",
+  "versionName": "2.2.6",
+  "versionCode": 10,
+    "apkUrl": "https://tqm-mos.com/tv/TQMTV226.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
-    "Viết lại giao diện Tab Phim cho Điện Thoại.",
-    "Hỗ trợ CleanTV đưa kênh nên màn hình và trình phát ( Beta )"
+    "Sửa lỗi Không hiện danh sách tập Phim khi thêm Addon"
   ]
 }
