@@ -1,9 +1,9 @@
 {
-  "versionName": "2.2.6",
-  "versionCode": 10,
-    "apkUrl": "https://tqm-mos.com/tv/TQMTV226.apk",
+  "versionName": "2.2.7",
+  "versionCode": 11,
+    "apkUrl": "https://tqm-mos.com/tv/TQMTV227.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
-    "Sửa lỗi Không hiện danh sách tập Phim khi thêm Addon"
+    "Sửa lỗi hệ thống Phim Ảnh"
   ]
 }
