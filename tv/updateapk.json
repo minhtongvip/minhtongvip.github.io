@@ -1,9 +1,10 @@
 {
-  "versionName": "2.2.7",
-  "versionCode": 11,
+  "versionName": "2.2.8",
+  "versionCode": 12,
     "apkUrl": "https://tqm-mos.com/tv/TQMTV227.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
-    "Sửa lỗi hệ thống Phim Ảnh"
+    "Sửa lỗi hệ thống Phim Ảnh",
+    "Viết lại trình phát cho Addon"
   ]
 }
