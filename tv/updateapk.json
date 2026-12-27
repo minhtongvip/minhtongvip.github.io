@@ -1,11 +1,12 @@
 {
-  "versionName": "2.2.9",
-  "versionCode": 13,
-    "apkUrl": "https://tqm-mos.com/tv/TQMTV229.apk",
+  "versionName": "2.3",
+  "versionCode": 14,
+    "apkUrl": "https://tqm-mos.com/tv/TQMTV23.apk",
   "title": "🎉 TQM•TV có phiên bản mới!",
   "changelog": [
     "Giao diện bóng đá được viết lại",
     "Trình phát toàn hệ thống được viết lại",
-    "Android TV bổ xung 2 nút chuyển kênh nên và xuống, lúc trước chỉ có trái phải."
+    "Android TV bổ xung 2 nút chuyển kênh nên và xuống, lúc trước chỉ có trái phải.",
+    "Sửa lỗi báo sai tập đã xem với Phim ảnh"
   ]
 }
