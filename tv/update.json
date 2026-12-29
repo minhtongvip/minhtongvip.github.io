@@ -1,12 +1,12 @@
 {
-  "version": "4.3.5",
-  "build": 14,
-  "download_url": "https://tqm-mos.com/tv/TQMTV435.ipa",
+  "version": "4.3.7",
+  "build": 16,
+  "download_url": "https://tqm-mos.com/tv/TQMTV437.ipa",
   "title": "🎉 TQM•📺 có phiên bản mới!",
   "message": "Chức năng :",
   "release_notes": [
-    "Sửa lỗi trình phát cho Carplay ( Beta ).",
-    "Trình phát được viết lại",
+    "Sửa lỗi trình phát cho Carplay Full màn hình.",
+    "Trình phát được viết lại cho Phim ảnh",
     "Giao diện Bóng đá được viết lại",
     "Giao diện TiVi được viết lại"
   ]
